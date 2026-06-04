@@ -1,0 +1,12 @@
+# Secrets — never commit
+.env
+.env.*
+
+# Runtime artifacts
+runs/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.DS_Store

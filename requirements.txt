@@ -1,0 +1,9 @@
+# Discharge Summary Agent — dependencies
+google-genai>=1.0.0          # Gemini via Vertex AI (structured output + reasoning)
+google-auth>=2.0.0           # service-account credentials
+pydantic>=2.0.0              # evidence-bound schemas + Gemini response_schema
+python-dotenv>=1.0.0         # .env loader (keys stay out of the repo)
+pymupdf>=1.23.0              # PDF -> text ingestion (secondary path; markdown is primary)
+rapidfuzz>=3.0.0             # fuzzy drug-name matching for medication reconciliation
+hydra-db-python>=0.1.0       # HydraDB graph memory (optional; local seed fallback if absent)
+pytest>=7.0.0               # deterministic safety-gate tests

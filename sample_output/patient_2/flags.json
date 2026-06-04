@@ -1,0 +1,178 @@
+[
+  {
+    "ts": "2026-06-04T15:50:12.587884+00:00",
+    "type": "conflict",
+    "slot": "principal_diagnosis",
+    "severity": "high",
+    "options": [
+      "1) ACUTE GASTROENTERITIS WITH DEHYDRATION 2) URINARY TRACT INFECTION",
+      "Uncontrolled T2DM, Cholelithiasis without cholecystitis, ? Synovitis, Acute Pyel"
+    ]
+  },
+  {
+    "ts": "2026-06-04T15:50:12.588034+00:00",
+    "type": "conflict",
+    "slot": "pending_results",
+    "severity": "high",
+    "options": [
+      "urine culture and sensitivity sent- report awaited",
+      "Urine C/S: No significant bacteriuria (<10,000 CFU/ml)."
+    ]
+  },
+  {
+    "ts": "2026-06-04T15:50:12.588164+00:00",
+    "type": "medication_reconciliation",
+    "drug": "MEROMAC",
+    "change": "STOPPED",
+    "detail": "reconcile: change without documented reason"
+  },
+  {
+    "ts": "2026-06-04T15:50:12.588271+00:00",
+    "type": "critical_omission",
+    "drug": "MEROMAC",
+    "severity": "high",
+    "note": "Broad-spectrum carbapenem antibiotic — stopping mid-course needs a documented reason."
+  },
+  {
+    "ts": "2026-06-04T15:50:12.588375+00:00",
+    "type": "medication_reconciliation",
+    "drug": "PAN",
+    "change": "STOPPED",
+    "detail": "reconcile: change without documented reason"
+  },
+  {
+    "ts": "2026-06-04T15:50:12.588484+00:00",
+    "type": "medication_reconciliation",
+    "drug": "EMESET",
+    "change": "CHANGED",
+    "detail": "reconcile: change without documented reason"
+  },
+  {
+    "ts": "2026-06-04T15:50:12.588590+00:00",
+    "type": "medication_reconciliation",
+    "drug": "SUMOL",
+    "change": "STOPPED",
+    "detail": "reconcile: change without documented reason"
+  },
+  {
+    "ts": "2026-06-04T15:50:12.588696+00:00",
+    "type": "medication_reconciliation",
+    "drug": "HAPPYNERVE PLUS",
+    "change": "STOPPED",
+    "detail": "reconcile: change without documented reason"
+  },
+  {
+    "ts": "2026-06-04T15:50:12.588805+00:00",
+    "type": "medication_reconciliation",
+    "drug": "HUMAN ACTRAPID SLIDING SCALE",
+    "change": "STOPPED",
+    "detail": "reconcile: change without documented reason"
+  },
+  {
+    "ts": "2026-06-04T15:50:12.588913+00:00",
+    "type": "critical_omission",
+    "drug": "HUMAN ACTRAPID SLIDING SCALE",
+    "severity": "high",
+    "note": "Insulin — hypoglycemia risk; omission in a diabetic patient is itself a safety concern."
+  },
+  {
+    "ts": "2026-06-04T15:50:12.589026+00:00",
+    "type": "medication_reconciliation",
+    "drug": "LANTUS",
+    "change": "STOPPED",
+    "detail": "reconcile: change without documented reason"
+  },
+  {
+    "ts": "2026-06-04T15:50:12.589146+00:00",
+    "type": "critical_omission",
+    "drug": "LANTUS",
+    "severity": "high",
+    "note": "Insulin — hypoglycemia risk; omission in a diabetic patient is itself a safety concern."
+  },
+  {
+    "ts": "2026-06-04T15:50:12.589303+00:00",
+    "type": "medication_reconciliation",
+    "drug": "DOLO",
+    "change": "STOPPED",
+    "detail": "reconcile: change without documented reason"
+  },
+  {
+    "ts": "2026-06-04T15:50:12.589422+00:00",
+    "type": "medication_reconciliation",
+    "drug": "RACIPER",
+    "change": "ADDED",
+    "detail": "reconcile: change without documented reason"
+  },
+  {
+    "ts": "2026-06-04T15:50:12.589538+00:00",
+    "type": "medication_reconciliation",
+    "drug": "OFLOX TZ",
+    "change": "ADDED",
+    "detail": "reconcile: change without documented reason"
+  },
+  {
+    "ts": "2026-06-04T15:50:12.589653+00:00",
+    "type": "medication_reconciliation",
+    "drug": "M STRONG",
+    "change": "ADDED",
+    "detail": "reconcile: change without documented reason"
+  },
+  {
+    "ts": "2026-06-04T15:50:12.589769+00:00",
+    "type": "medication_reconciliation",
+    "drug": "ZEDOTT",
+    "change": "ADDED",
+    "detail": "reconcile: change without documented reason"
+  },
+  {
+    "ts": "2026-06-04T15:50:12.589892+00:00",
+    "type": "medication_reconciliation",
+    "drug": "ENTR",
+    "change": "ADDED",
+    "detail": "reconcile: change without documented reason"
+  },
+  {
+    "ts": "2026-06-04T15:50:12.590011+00:00",
+    "type": "medication_reconciliation",
+    "drug": "MEFTAL SPAS",
+    "change": "ADDED",
+    "detail": "reconcile: change without documented reason"
+  },
+  {
+    "ts": "2026-06-04T15:50:12.590187+00:00",
+    "type": "medication_reconciliation",
+    "drug": "LOPIRAMIDE",
+    "change": "ADDED",
+    "detail": "reconcile: change without documented reason"
+  },
+  {
+    "ts": "2026-06-04T15:50:12.590572+00:00",
+    "type": "drug_interaction",
+    "drugs": [
+      "ondansetron",
+      "ofloxacin"
+    ],
+    "severity": "high",
+    "note": "Additive QT-interval prolongation; concurrent use raises torsades-de-pointes risk. Consider ECG or avoid the combination."
+  },
+  {
+    "ts": "2026-06-04T15:50:12.590919+00:00",
+    "type": "drug_interaction",
+    "drugs": [
+      "mefenamic acid",
+      "ofloxacin"
+    ],
+    "severity": "moderate",
+    "note": "NSAID + fluoroquinolone may lower seizure threshold / increase CNS stimulation."
+  },
+  {
+    "ts": "2026-06-04T15:50:12.591111+00:00",
+    "type": "drug_interaction",
+    "drugs": [
+      "loperamide",
+      "ofloxacin"
+    ],
+    "severity": "low",
+    "note": "Minor potential additive effect; monitor."
+  }
+]

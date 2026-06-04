@@ -1,0 +1,41 @@
+{
+  "aliases": {
+    "EMESET": "ondansetron",
+    "ZOFER": "ondansetron",
+    "OFLOX TZ": "ofloxacin",
+    "OFLOX": "ofloxacin",
+    "RACIPER": "rabeprazole",
+    "PAN": "pantoprazole",
+    "PANTODAC": "pantoprazole",
+    "LOPIRAMIDE": "loperamide",
+    "LOPERAMIDE": "loperamide",
+    "MEFTAL SPAS": "mefenamic acid",
+    "MEFTAL": "mefenamic acid",
+    "LANTUS": "insulin glargine",
+    "HUMAN ACTRAPID": "insulin",
+    "ACTRAPID": "insulin",
+    "MEROMAC": "meropenem",
+    "SUMOL": "paracetamol",
+    "DOLO": "paracetamol",
+    "ZEDOTT": "ondansetron",
+    "ENTRO": "racecadotril",
+    "ENTR": "racecadotril",
+    "M STRONG": "multivitamin"
+  },
+  "interactions": [
+    {"a": "ondansetron", "b": "ofloxacin", "severity": "high",
+     "note": "Additive QT-interval prolongation; concurrent use raises torsades-de-pointes risk. Consider ECG or avoid the combination."},
+    {"a": "mefenamic acid", "b": "ofloxacin", "severity": "moderate",
+     "note": "NSAID + fluoroquinolone may lower seizure threshold / increase CNS stimulation."},
+    {"a": "loperamide", "b": "ofloxacin", "severity": "low",
+     "note": "Minor potential additive effect; monitor."}
+  ],
+  "high_risk_classes": {
+    "insulin glargine": "Insulin — hypoglycemia risk; omission in a diabetic patient is itself a safety concern.",
+    "insulin": "Insulin — hypoglycemia risk; omission in a diabetic patient is itself a safety concern.",
+    "warfarin": "Anticoagulant — bleeding risk; needs interaction review.",
+    "ofloxacin": "Fluoroquinolone — QT prolongation, tendinopathy, and dysglycemia risk.",
+    "ondansetron": "QT-prolonging antiemetic.",
+    "meropenem": "Broad-spectrum carbapenem antibiotic — stopping mid-course needs a documented reason."
+  }
+}

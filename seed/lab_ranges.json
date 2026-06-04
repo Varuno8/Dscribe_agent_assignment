@@ -1,0 +1,16 @@
+{
+  "sodium": {"low": 135, "high": 145, "unit": "mmol/L"},
+  "potassium": {"low": 3.5, "high": 5.0, "unit": "mmol/L"},
+  "chloride": {"low": 98, "high": 107, "unit": "mmol/L"},
+  "creatinine": {"low": 0.7, "high": 1.4, "unit": "mg/dL"},
+  "rbs": {"low": 80, "high": 140, "unit": "mg/dL"},
+  "random blood sugar": {"low": 80, "high": 140, "unit": "mg/dL"},
+  "hba1c": {"low": 4.0, "high": 5.7, "unit": "%"},
+  "crp": {"low": 0, "high": 5.0, "unit": "mg/L"},
+  "haemoglobin": {"low": 13.0, "high": 17.0, "unit": "gm/dl"},
+  "tlc": {"low": 4000, "high": 11000, "unit": "cells/cumm"},
+  "platelet": {"low": 1.5, "high": 4.5, "unit": "lakhs/cumm"},
+  "ph": {"low": 7.35, "high": 7.45, "unit": ""},
+  "bicarbonate": {"low": 22, "high": 28, "unit": "mmol/L"},
+  "lvef": {"low": 55, "high": 70, "unit": "%"}
+}
